@@ -26,7 +26,7 @@ const rishi = {
   alsoBuild: "Android apps, vibe-coded and shipped",
   learning:  "AI software development: RAG, agents, MCP, context engineering",
   education: "VIT Vellore",
-  certified: ["Azure Solutions Architect Expert", "DevOps Engineer Expert", "Azure Administrator Associate", "AB-620 AI Agent Builder", "AB-100 Agentic AI Solutions Architect"],
+  certified: ["Azure Solutions Architect Expert", "DevOps Engineer Expert", "Azure Administrator Associate", "AB-620 AI Agent Builder", "AB-100 Agentic AI Solutions Architect", "Intelligent Applications Builder"],
   funFact:   "I keep my notes in a public library instead of browser bookmarks.",
 } as const;
 ```
@@ -46,8 +46,9 @@ const rishi = {
 | 🏛️ | **Microsoft Certified: Azure Solutions Architect Expert** | Jul 2026 | Jul 2027 | [Credential](https://learn.microsoft.com/api/credentials/share/en-us/yoitsrishi/D8110DDE63F2A8FB?sharingId=D80A8DFA6330BBB9) |
 | 🔁 | **Microsoft Certified: DevOps Engineer Expert** | Jul 2026 | Jul 2027 | [Credential](https://learn.microsoft.com/api/credentials/share/en-us/yoitsrishi/6DCB738BCC0F18EA?sharingId=D80A8DFA6330BBB9) |
 | ☁️ | **Microsoft Certified: Azure Administrator Associate** | Jul 2026 | Jul 2027 | [Credential](https://learn.microsoft.com/api/credentials/share/en-us/yoitsrishi/DC01928D488B1B49?sharingId=D80A8DFA6330BBB9) |
-| 🤖 | **AB-620: AI Agent Builder Associate** | n/a | n/a | n/a |
-| 🧩 | **AB-100: Agentic AI Business Solutions Architect Expert** | n/a | n/a | n/a |
+| 🧩 | **Microsoft Certified: Agentic AI Business Solutions Architect Expert** (AB-100) | Dec 2026 | Dec 2027 | [Credential](https://learn.microsoft.com/api/credentials/share/en-us/RishiRanjan-9895/BBE3CCE08A2B5FC3?sharingId=FE1C4B53C67C990D) |
+| 🤖 | **Microsoft Certified: AI Agent Builder Associate** (AB-620) | Dec 2026 | Dec 2027 | [Credential](https://learn.microsoft.com/api/credentials/share/en-us/RishiRanjan-9895/D768CBBB3E44D27?sharingId=FE1C4B53C67C990D) |
+| 💡 | **Microsoft Certified: Intelligent Applications Builder Associate** | n/a | n/a | [Credential](https://learn.microsoft.com/api/credentials/share/en-us/RishiRanjan-6747/F7E3E159B7A95941?sharingId=62AB365ADD6CDF16) |
 
 > 🎯 **Up next:** Claude Certified Developer Foundations (CCDV-F)
 
