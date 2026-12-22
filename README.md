@@ -69,6 +69,6 @@ const rishi = {
 
 ## `~/reading`
 
-<a href="https://app.daily.dev/yoitsrishi"><img src="https://api.daily.dev/devcards/03075b6b37ee42439ad085d93864b0b7.png?r=2026122213" width="300" alt="Rishi Ranjan's Dev Card"/></a>
+<a href="https://app.daily.dev/yoitsrishi"><img src="https://api.daily.dev/devcards/03075b6b37ee42439ad085d93864b0b7.png?r=2026122222" width="300" alt="Rishi Ranjan's Dev Card"/></a>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:c084fc,50:7c9cff,100:0b0b10&section=footer" alt="" />
